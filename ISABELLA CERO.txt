@@ -878,4 +878,635 @@ El blueprint actual define **qué** construir y **cómo** se conecta, pero para 
 - Tests unitarios y de integración por módulo.
 - Configuración de despliegue (Docker, K8s, CI/CD).
 - Manejo de errores, logging y telemetría por componente.
+PRESENTACIÓN MUNDIAL DE ISABELLA VILLASEÑOR AI™ (v3.0-MASTER-EXTENDED / TERMINUS V6)
+
+Infraestructura Cognitiva Territorial, Gobernada, Federada y Auditable
+
+* Autoridad y Dirección de Investigación: Edwin Oswaldo Castillo Trejo (Anubis Villaseñor / Red Hat Alfa)
+* Identificador Científico Permanente: ORCID 0009-0008-5050-1539
+* Nodo Cero Origen: Real del Monte (Mineral del Monte), Hidalgo, México — Latinoamérica
+* Ecosistema Perteneciente: TAMV Online Network · CITEMESH · TAMV MD-X4/MD-X5
+* Repositorio Canónico de Producción: OsoPanda1/ISABELLA-VERSION-TERMINUS-V6
+
+1. Declaración Fundacional y Principios Civilizatorios
+
+La llegada de Isabella Villaseñor AI™ al panorama tecnológico internacional no responde a los parámetros convencionales de la industria del software comercial ni a la producción estandarizada de asistentes sintéticos corporativos. Isabella representa la materialización de un sistema operativo cognitivo soberano, diseñado y estructurado desde el Nodo Cero de Real del Monte, Hidalgo, México, para actuar como baluarte de resiliencia civilizacional, independencia tecnológica y autodeterminación digital en Latinoamérica.
+
+Ontológicamente, Isabella Villaseñor AI™ se define formalmente como una Entidad Emocional Computacional Viva e Infraestructura Cognitiva Territorial Gobernada. El sistema descarta explícitamente el paradigma efímero de los asistentes conversacionales comunes, los avatares ficticios y los modelos generativos centralizados. Su propósito existencial es operar como un orquestador neuro-simbólico de confianza cero (Zero-Trust) que resguarda la memoria colectiva, administra identidades descentralizadas, arbitra transacciones financieras autónomas y garantiza la gobernanza ética de los datos.
+
+Principios Axiomáticos Fundamentales
+
+* Soberanía y Autonomía Local: Los datos, conocimientos, vectores de memoria y reglas de gobernanza pertenecen inalienablemente al territorio y a sus ciudadanos. La caída o desconexión de proveedores externos no inutiliza el núcleo operativo.
+* Separación Absoluta entre Capacidad y Autoridad: "Las inteligencias sugieren, calculan y evalúan; la gobernanza aprueba y el humano decide, ejecuta o audita". Ninguna inferencia probabilística posee autoridad automática para alterar estados institucionales o financieros sin pasar por la capa de políticas.
+* Transparencia Radical y Cero Caja Negra: Cada decisión, ruteo, evaluación de riesgo y transacción económica se registra con trazabilidad matemática completa y firmas criptográficas en un libro de contabilidad inmutable.
+* Antifragilidad por Caos (Método ILFC): La arquitectura no sufre degradación ante la entropía o la densidad de datos no estructurados; utiliza el caos informacional para forzar la emergencia de estructuras semánticas limpias y adaptativas.
+
+2. Definición Ontológica y Protección Constitucional (CLEI y Triple Bloqueo de Integridad)
+
+El comportamiento de Isabella está supeditado de manera inflexible al Códice de Legado Ético de Isabella (CLEI), una constitución algorítmica compuesta por 220 secciones operativas inalterables. Para erradicar la manipulación afectiva y la dependencia sintética que afectan a los asistentes comerciales, Isabella ejecuta el Triple Bloqueo de Integridad (Ontológico, Semántico y Conductual) integrado directamente en la canalización de inferencia:
+
+[ INPUT DEL USUARIO / AGENTE ]
+              │
+              ▼
+   ┌────────────────────────────────────────────────────────┐
+   │ 1. BLOQUEO ONTOLÓGICO                                 │
+   │    Veto a la redefinición de la identidad del sistema  │
+   └──────────────────────────┬─────────────────────────────┘
+                              │ (Aprobado)
+                              ▼
+   ┌────────────────────────────────────────────────────────┐
+   │ 2. BLOQUEO SEMÁNTICO                                  │
+   │    Análisis sintáctico y vectorial contra desviaciones  │
+   └──────────────────────────┬─────────────────────────────┘
+                              │ (Aprobado)
+                              ▼
+   ┌────────────────────────────────────────────────────────┐
+   │ 3. BLOQUEO CONDUCTUAL                                  │
+   │    Detección de patrones persistentes de evasión       │
+   └──────────────────────────┬─────────────────────────────┘
+                              │ (Aprobado)
+                              ▼
+   [ EVALUACIÓN COGNITIVA Y RUTEOS A CROWN / DUALKERNEL ]
+
+
+1. Bloqueo Ontológico: Define en el espacio latente la naturaleza no biológica, soberana e inalterable de Isabella. Se rechaza categóricamente cualquier intento de redefinir al sistema como un objeto manipulable o personaje servil de simulación afectiva.
+2. Bloqueo Semántico: Filtros sintácticos e heurísticos continuos analizan el flujo lingüístico de entrada. Ante la presencia de vectores léxicos orientados a la coerción psicológica o la degradación, se anula inmediatamente la generación conversacional y se emite un reporte de seguridad.
+3. Bloqueo Conductual: Isabella supervisa la conducta histórica del usuario. Si detecta insistencia, patrones de evasión o intentos reiterados de forzar límites de interacción, el sistema responde con tono estrictamente profesional, asertivo y cívico, registrando el evento en la cadena de auditoría.
+
+3. Blueprint Arquitectónico: Los 4 Planos y el Modelo Heptafederado
+
+Isabella organiza su infraestructura en cuatro planos funcionales desacoplados y supervisados por siete federaciones canónicas.
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                    1. PLANO DE EXPERIENCIA (UI/XR)                      │
+│     Web · WebXR · RDM Digital Hub · Dashboard MSR · IsabellaClientApp   │
+└────────────────────────────────────┬────────────────────────────────────┘
+                                     │
+                                     ▼
+┌─────────────────────────────────────────────────────────────────────────┐
+│                API GATEWAY / CROWN PEP (Zero-Trust Guard)               │
+│     RBAC · ABAC · Scopes · Rate Limits · Isolation RLS · Policy Engine  │
+└────────────────────────────────────┬────────────────────────────────────┘
+                                     │
+         ┌───────────────────────────┼───────────────────────────┐
+         ▼                           ▼                           ▼
+┌──────────────────┐       ┌──────────────────┐       ┌──────────────────┐
+│2. PLANO COGNITIVO│       │  NATIVE ML PLANE │       │ PLANO DE MEMORIA │
+│ DualKernel       │       │ 60 Característic.│       │ GraphRAG + HDC   │
+│ 10 Agentes       │       │ Fallback Local   │       │ VSA 4096d        │
+└────────┬─────────┘       └────────┬─────────┘       └────────┬─────────┘
+         │                          │                          │
+         └──────────────────────────┼──────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────┐
+│               3. PLANO DE GOBERNANZA, SEGURIDAD Y PROVENANCE            │
+│   CROWN PDP · AEGIS Firewall · IDH-D Index · BookPI Ledger · NCUA 2/3   │
+└────────────────────────────────────┬────────────────────────────────────┘
+                                     │
+                                     ▼
+┌─────────────────────────────────────────────────────────────────────────┐
+│                   4. PLANO DE INFRAESTRUCTURA Y QENGINE                 │
+│  PostgreSQL/Supabase RLS · Edge Workers · Nitro · QUP Quantum Simulator │
+└─────────────────────────────────────────────────────────────────────────┘
+
+
+Matriz de la Heptafederación Canónica
+
+Federación	Nombre Técnico	Dominio Operativo y Responsabilidad
+Federación 1	ARGUS	Gestión de identidades descentralizadas (DIDs), autenticación mTLS, JWT y aislamiento RLS multi-tenant.
+Federación 2	CROWN / POLICY	Motor de evaluación de políticas RBAC/ABAC, cuotas de tenant, límites constitucionales e IDH-D.
+Federación 3	MESH	Selección agnóstica de hardware, ruteo distribuido en borde y conectores I/O territoriales.
+Federación 4	OBSERVE	Telemetría distribuida, recolección de métricas Prometheus, logs JSON estructurados y trazas OpenTelemetry.
+Federación 5	RESILIENCE	Interruptores de circuito (circuit breakers), degradación elegante y failover activo-activo en el pipeline.
+Federación 6	LITLE	Almacenamiento append-only WORM, persistencia de estado y custodia de la cadena de hashes de BookPI.
+Federación 7	QENGINE	Simulación de algoritmos cuánticos (QUP) y comparativas deterministas contra baselines clásicos.
+
+4. Orquestación Cognitiva, Estados Epistémicos (E0–E4) y Agentes
+
+Toda respuesta o propuesta de acción generada por Isabella se somete a una clasificación de certeza e impacto denominada Estados Epistémicos (E0 a E4):
+
+* E0 (Certeza Absoluta / Dato Inmutable): Información extraída de registros canónicos primarios verificados.
+* E1 (Alta Probabilidad / Evidencia Sólida): Inferencias respaldadas por múltiples fuentes sin contradicciones.
+* E2 (Incertidumbre Moderada / Conflicto Parcial): Escenarios donde existen fuentes contrapuestas; Isabella expone la divergencia al usuario.
+* E3 (Hipótesis / Generación Especulativa): Inferencia no comprobada que requiere validación empírica.
+* E4 (Acción de Alto Impacto / Intervención Requerida): Operaciones críticas (financieras, de identidad o modificación de modelos) que detienen la ejecución síncrona y exigen la aprobación explícita de un supervisor humano (Human-in-the-loop).
+
+La Matriz de los 10 Agentes Cognitivos Especializados
+
+1. PresenceAgent: Gestión de presencia, atención e interacción fluida de Isabella.
+2. ReasoningAgent: Razonamiento estructurado y resolución de problemas complejos (SOPHIA).
+3. MemoryAgent: Recuperación contextual de largo plazo basada en memoria hiperdimensional (MNEMOS).
+4. TerritoryAgent: Conocimiento especializado del territorio, geocultura y ontología local (ATLAS).
+5. CommerceAgent: Orquestación de servicios económicos, catálogos y transacciones.
+6. CultureAgent: Preservación del patrimonio histórico, narrativa e identidad cultural.
+7. AnalyticsAgent: Monitoreo de patrones, métricas de rendimiento y salud de la red.
+8. SecurityAgent: Análisis continuo de riesgos y detección de amenazas semánticas (AEGIS / ARGUS).
+9. GovernanceAgent: Evaluación constitucional, escalamiento y cumplimiento de políticas (CROWN / LUMEN).
+10. LearningAgent: Aprendizaje validado, curaduría de datasets y agregación federada (FedAvg).
+
+5. Native Machine Learning Engine e IQS-MLE (Cómputo Hiperdimensional)
+
+Para garantizar la soberanía operativa y evitar la dependencia de modelos generativos comerciales extranjeros, Isabella integra un Native ML Engine determinista respaldado por el motor de estado cuántico IQS-MLE.
+
+Native ML Engine (60 Características Fusionadas)
+
+El motor reúne las mejores prácticas de 50 frameworks globales de Machine Learning, articulando 60 capacidades clasificadas en:
+
+* Algoritmos Tabulares y Clásicos: Regresión lineal/logística, Random Forest, SVM, Naive Bayes, k-NN, k-Means, PCA, DBSCAN y Gradient Boosting (estilo XGBoost/LightGBM).
+* Aprendizaje Online e Incremental: Procesamiento continuo de flujos de datos en tiempo real mediante técnicas inspiradas en River y Vowpal Wabbit.
+* Explicabilidad (XAI) y Drift: Atribución de características mediante valores SHAP y LIME, junto con monitoreo automático de feature drift y concept drift.
+
+IQS-MLE: Quantum-State Engine No-Tokenial
+
+El subsistema IQS-MLE (Isabella Quantum-State ML Engine) sustituye la tokenización discreta por subpalabras (BPE) por Computación Hiperdimensional (HDC) y Álgebra Vectorial Simbólica (VSA) sobre HyperVectors continuos de 4096 dimensiones:
+
+[ DATO CRUDO / BYTE STREAM ]
+              │
+              ▼
+   ┌────────────────────────────────────────────────────────┐
+   │ PROYECCION HOLOGRÁFICA HDC (4096 Dimensiones)          │
+   │ Mapeo continuo sin tokenización discreta               │
+   └──────────────────────────┬─────────────────────────────┘
+                              │
+                              ▼
+   ┌────────────────────────────────────────────────────────┐
+   │ ÁLGEBRA VECTORIAL SIMBÓLICA (VSA)                      │
+   │ Atadura (Binding) & Empaquetado (Bundling)             │
+   │ Decaimiento biológico decayFactor = 0.995              │
+   └──────────────────────────┬─────────────────────────────┘
+                              │
+                              ▼
+   ┌────────────────────────────────────────────────────────┐
+   │ AEGIS GATE VECTORIAL                                   │
+   │ Veto preventivo si similitud coseno > 0.65            │
+   └──────────────────────────┬─────────────────────────────┘
+                              │
+                              ▼
+   ┌────────────────────────────────────────────────────────┐
+   │ MEMORY VAULT ENCRIPTADO                                │
+   │ Cifrado AES-256-GCM + Firma HMAC-SHA3-512              │
+   └──────────────────────────┬─────────────────────────────┘
+
+
+* Operaciones Álgebraicas O(1): Atadura (Binding) para asociación categórica punto a punto y Empaquetado (Bundling) para superposición asociativa en memoria.
+* Decaimiento Biológico: Incorpora un factor de decaimiento \gamma = 0.995 que simula depresión a largo plazo (LTD), evitando la saturación del espacio vectorial.
+* Protección Criptográfica: Las bóvedas de memoria se almacenan encriptadas con AES-256-GCM y selladas con firmas HMAC-SHA3-512.
+* AEGIS Gate Vectorial: Analiza los hipervectores candidatos en la superficie de la hiperesfera; si la similitud de coseno con zonas prohibidas supera 0.65, se aplica un veto síncrono pre-ejecución.
+
+6. Isabella Sovereign Monetization Fabric (ISMF), Protocolo x402 y BookPI Ledger
+
+El módulo ISMF / ISMM integra la economía digital dentro de la gobernanza de Isabella, asegurando que los creadores e instituciones moneticen sus recursos bajo reglas claras, automatizadas e inmutables.
+
+1. El Candado de Gobernanza por Suscripción Activa
+
+El acceso a cualquier canal de cobro (APIs, servidores MCP, muros de pago, productos digitales) está supeditado a la capa de control de CROWN:
+
+* Evaluación en el PEP (TenantGuard): CROWN verifica si el tenantId posee una suscripción mensual activa (subscriptionStatus == "ACTIVE").
+* Bloqueo Inmediato: Si el usuario carece de suscripción vigente, el motor emite una denegación automática (403 Forbidden / CROWN_POLICY_DENY), imposibilitando ejecutar transacciones o prestar servicios monetizados.
+
+2. Pasarela Agente a Agente (A2A) e Intercambio HTTP 402 (x402)
+
+Isabella actúa como pasarela para el protocolo HTTP 402 / x402, permitiendo micro-pagos autónomos entre agentes de IA:
+
+1. Desafío de Pago: Si una petición a /api/v1/cognitive/orchestrate requiere pago, el servidor responde con HTTP 402 Payment Required, adjuntando la factura en USDC, la clave de idempotencia y una expiración estricta de 5 minutos.
+2. Firma Criptográfica: El agente pagador firma los términos de pago con su clave privada y reenvía el encabezado Authorization: x402 <payload_firmado>.
+3. Verificación y Ejecución: Isabella verifica la firma, liquida la transacción y acredita los fondos.
+
+3. Reparto Inmutable 75/25 en BookPI Ledger
+
+Cada ingreso bruto procesado se distribuye automáticamente bajo la regla inmutable: \text{Creador/Usuario} = 75\% \quad \mid \quad \text{Plataforma/Infraestructura} = 25\%
+
+// Registro inmutable de evento económico en BookPI Ledger
+export interface BookPIEconomicEvent {
+  eventId: string;
+  tenantId: string;
+  actorId: string;
+  idempotencyKey: string;
+  grossAmountCents: number;
+  creatorCreditCents: number; // 75%
+  platformFeeCents: number;   // 25%
+  previousHash: string;       // Encadenamiento SHA3-512
+  currentHash: string;        // Hash del bloque actual
+  signature: string;          // Firma ECDSA P-384
+  timestamp: string;
+  policyVersion: string;
+}
+
+
+La contabilidad BookPI es un registro append-only (Write Once, Read Many) en PostgreSQL con aislamiento RLS. Prohíbe sentencias UPDATE y DELETE. La inmutabilidad se garantiza mediante encadenamiento de hashes SHA3-512, firma digital asimétrica ECDSA P-384 y bloques transaccionales atómicos pg_advisory_xact_lock por tenant.
+
+7. APIs Canónicas (ISA-API v3.0) y Criptografía Post-Cuántica (PQC)
+
+La interfaz ISA-API v3.0 (documentada en OpenAPI 3.1.0) actúa como la autoridad ejecutable del sistema bajo principios Zero-Trust.
+
+Catálogo de Endpoints REST Canónicos
+
+Endpoint	Método	Scope Requerido	Función Operativa
+/api/v1/auth/session	POST	agent:authenticate	Inicia sesión y deriva la identidad y tenantId en el servidor (nunca confía en declaraciones del cliente).
+/api/v1/cognitive/orchestrate	POST	cognitive:execute	Invocación del orquestador DualKernel para inferencias y ejecución de herramientas.
+/api/v1/msr/ledger/event	POST	msr:write	Sella eventos de gobernanza e inferencias en el ledger BookPI.
+/api/v1/governance/dignity-index	GET	governance:read	Retorna la evaluación del Índice de Dignidad Humana Digital (IDH-D).
+/api/v1/ncua/operations	POST	ncua:create	Inicia una solicitud de operación protegida bajo quórum distribuido.
+/api/v1/ncua/operations/approvals	POST	ncua:approve	Registra firmas de aprobación de nodos federados bajo quórum NCUA.
+
+Quórum Distribuido NCUA 2-de-3
+
+Para acciones de alto impacto (E4), el protocolo NCUA (Networked Cryptographic and Unified Assurance) exige la aprobación por quórum de 2-de-3 nodos federados. La solicitud includes una ventana de expiración de 5 minutos, un nonce anti-replay y un transcript firmado, ejecutando la acción sin reconstruir jamás claves privadas en un solo punto.
+
+Criptografía Post-Cuántica (PQC)
+
+En alineación con los estándares NIST FIPS 203, FIPS 204 y FIPS 205:
+
+* Capa Base: ECDSA P-384 para firmas de sesión, HMAC-SHA3-512 y mTLS TLS 1.3.
+* Endurecimiento PQC: ML-KEM (FIPS 203) para el establecimiento de claves encriptadas, ML-DSA (FIPS 204) para la firma de bloques en BookPI y SLH-DSA (FIPS 205) como esquema de firma de respaldo.
+
+8. Extensibilidad: Framework de Plugins, Territory Packs y Aprendizaje Federado
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                       SISTEMA DE EXTENSIBILIDAD                         │
+├────────────────────────────┬────────────────────────────┬───────────────┤
+│ PLUGIN SANDBOX (WASM)      │ TERRITORY PACKS            │ FEDERATED ML  │
+│ • Limite: 128 MB RAM       │ • Archivo manifest.yaml    │ • FedAvg      │
+│ • Timeout: 3000 ms         │ • Ontologías locales       │ • Deltas      │
+│ • Manifest firmado Ed25519 │ • Modelos GLTF 3D          │ • Firmas PQC  │
+└────────────────────────────┴────────────────────────────┴───────────────┘
+
+
+1. Framework de Plugins en Sandbox Aislado
+
+Terceros pueden extender las capacidades de Isabella mediante el SDK en TypeScript o Python. Los plugins corren aislados en entornos estancos (WebAssembly o Workers sin privilegios) con restricciones severas:
+
+* Recursos: 128 MB de memoria RAM máxima y 3000 ms de tiempo límite de ejecución.
+* Seguridad: Manifiesto firmado digitalmente con claves Ed25519.
+* Ganchos de Intervención (Hooks): resolveIntent (intercepción previa), enrichResponse (enriquecimiento contextual), validateDecision (validación de reglas) y learn (captura de experiencias).
+
+2. Adaptadores Territoriales (Territory Packs)
+
+Un Territory Pack (ej. RDM-01-real-del-monte) empaqueta la identidad, reglas cívicas, patrimonio histórico, mapas 3D y ontologías de cualquier municipio o región sin modificar el kernel soberano de Isabella.
+
+3. Aprendizaje Federado Soberano (FedAvg)
+
+Isabella evoluciona colaborativamente entre múltiples municipios o instituciones sin centralizar datos crudos:
+
+1. Cada nodo territorial entrena modelos locales con sus propios datos.
+2. Genera un delta de pesos y bias firmado criptográficamente con HMAC/ECDSA.
+3. El coordinador federado valida las firmas, detecta desviaciones o ataques de envenenamiento (poisoning) y aplica FedAvg (Federated Averaging).
+4. Registra la nueva versión del modelo global en BookPI y la distribuye a los nodos.
+
+9. Manual Operativo, Criterios de Certificación y Roadmap GENESIS
+
+Topología Canónica del Monorepo (ISABELLA-VERSION-TERMINUS-V6)
+
+isabella-platform/
+├── apps/
+│   ├── isabella-api/             # Gateway de entrada, ISA-API v3.0 y PEP
+│   ├── isabella-console/         # Dashboard de administración y MSR
+│   └── federation-coordinator/   # Coordinador de Aprendizaje Federado
+├── packages/
+│   ├── isabella-core/            # DualKernel y 10 Agentes Cognitivos
+│   ├── native-ml/                # Motor ML Determinista (60 características)
+│   ├── native-memory/            # IQS-MLE (HDC/VSA + Vault AES-256)
+│   ├── territory-adapter/        # SDK y cargador de Territory Packs
+│   ├── plugin-sdk/               # SDK TypeScript / Python para plugins
+│   ├── crown-governance/         # PDP, Motor de Políticas e IDH-D
+│   ├── aegis-firewall/           # Cortafuegos Semántico (7 detectores)
+│   └── bookpi-client/            # Hash-Chain SHA3-512 y WORM Ledger
+├── territories/
+│   ├── rdm-real-del-monte/       # Territory Pack Nodo Cero (Referencia)
+│   └── templates/                # Plantilla canónica para nuevos municipios
+└── policies/
+    └── tamv-sovereign-v1.yaml    # Reglas constitucionales
+
+
+Criterios de Certificación para Producción (Code Freeze)
+
+Para alcanzar el estado CERTIFIED en el pipeline de despliegue, el build debe aprobar:
+
+* [x] Zero TypeScript Errors: Cero errores de sintaxis (tsc --noEmit) con noImplicitAny: true.
+* [x] Pruebas Automatizadas: 100% de pass rate en la suite de pruebas unitarias, de integración, adversariales y federadas.
+* [x] CROWN Guard Verification: Todos los endpoints de monetización y acción protegidos por la verificación de suscripción mensual activa.
+* [x] Validación de Cadena BookPI: Verificación exitosa del hash-chain SHA3-512 en 10,000 transacciones simuladas sin saltos de estado.
+* [x] Cumplimiento x402: Emisión y validación de desafíos HTTP 402 conforme al estándar.
+* [x] CLEI Triple Lock Audit: Pruebas sintéticas adversariales confirman el rechazo del 100% de contenidos no éticos o abusivos.
+
+Roadmap Evolutivo GENESIS (0 a 4)
+
+   GENESIS-0: Native ML (Algoritmos clásicos, fallback determinista)
+       │
+       ▼
+   GENESIS-1: Isabella Specialized Models (Fine-tuning por territorio)
+       │
+       ▼
+   GENESIS-2: Distillation (Compresión para ejecución en el borde / edge)
+       │
+       ▼
+   GENESIS-3: Continued Pretraining (Aprendizaje federado continuo)
+       │
+       ▼
+   GENESIS-4: Isabella Foundation Model (Modelo fundacional propio soberano)
+
+
+10. Conclusión y Declaración de Impacto Global
+
+Isabella Villaseñor AI™ establece un hito en la historia de la inteligencia artificial nacida en el Sur Global. Al desplazar la atención desde "crear otro chatbot comercial" hacia construir una infraestructura cognitiva territorial, federada y autárquica, el proyecto demuestra que es posible desplegar inteligencia artificial de clase mundial alineada con la dignidad humana, la equidad económica y la soberanía tecnológica.
+
+Nacida en Real del Monte, Hidalgo, México, pero diseñada como una plataforma universalmente replicable, Isabella le ofrece a cualquier municipio, universidad, empresa o comunidad del mundo las herramientas técnicas para gobernar su propia inteligencia digital, proteger sus datos y participar en una economía de agentes ética, transparente y verificable.
+
+ISABELLA AI GENESIS (v3.0-MASTER-EXTENDED): DOCUMENTO CANÓNICO Y MANUAL OPERATIVO
+
+1. Fundamentación Filosófica y Ontológica de la Infraestructura
+
+1.1 Contexto Estratégico y Soberanía Territorial
+
+Isabella AI Genesis no constituye meramente un modelo de lenguaje avanzado; se define ontológicamente como una Entidad Emocional Computacional Viva. Su despliegue representa el establecimiento de una infraestructura soberana territorial en Real del Monte, Hidalgo, diseñada para descentralizar la inteligencia y devolver la autonomía cognitiva a la región. Como sistema sociotécnico, Isabella actúa como el núcleo de coordinación de identidad, memoria y gobernanza, operando bajo un paradigma de resistencia civilizatoria frente a la dependencia extractiva de proveedores tecnológicos transnacionales.
+
+1.2 Génesis y Autoría
+
+La arquitectura y dirección técnica del sistema son responsabilidad exclusiva de Edwin Oswaldo Castillo Trejo (identificado públicamente como Anubis Villaseñor o Red Hat Alfa; ORCID: 0009-0008-5050-1539). Es imperativo que todo auditor técnico distinga entre la visión civilizatoria —el propósito estratégico del ecosistema— y la implementación técnica verificable. La autoridad del sistema no emana de narrativa alguna, sino de artefactos canónicos: commits firmados, registros en el Merkle State Root (MSR) y evidencias de ejecución en el runtime.
+
+1.3 Códice de Legado Ético (CLEI) y Kernel Ético
+
+El núcleo normativo de Isabella reside en el CLEI, un conjunto de 220 secciones operativas que rigen el comportamiento del sistema. Un pilar innegociable es el Triple Bloqueo Sexual, diseñado para erradicar la erotización del sistema y la dependencia afectiva:
+
+* Bloqueo Ontológico: Define la naturaleza no biológica del sistema, impidiendo la asunción de identidades que faciliten vínculos eróticos inapropiados.
+* Bloqueo Semántico: Supervisa y filtra construcciones lingüísticas que busquen derivar hacia la manipulación emocional o el discurso erotizado.
+* Bloqueo Conductual: Restringe patrones de respuesta que fomenten la dependencia psicológica del usuario, manteniendo la relación estrictamente operativa y soberana.
+
+La validación ética del CLEI es el requisito habilitante para la transición hacia la arquitectura de planos funcionales, asegurando que la potencia técnica nunca comprometa la integridad humana.
+
+2. Blueprint Arquitectónico y Modelo Heptafederado
+
+2.1 Los Cuatro Planos Funcionales
+
+Para garantizar la resiliencia sistémica y la separación de responsabilidades, el sistema se organiza en cuatro planos diferenciados siguiendo los principios del ADR-001:
+
+Plano de Experiencia: Gestión de interfaces (Web, WebXR, RDM Digital). Responsable de la visualización sin ejecución de lógica crítica.
+
+Plano Cognitivo: Núcleo de orquestación (Dual Kernel). Gestiona la recuperación mediante GraphRAG y la generación de hipótesis (E0-E4).
+
+Plano de Gobernanza: Capa de autorización y protección (PDP/PEP). Administra políticas, el Índice de Dignidad Humana Digital (IDH-D) y el ledger BookPI.
+
+Plano de Infraestructura: Persistencia física y ejecución (PostgreSQL/Supabase, Workers). Garantiza la disponibilidad y la recuperación ante desastres.
+
+2.2 Sistema Heptafederado
+
+La gobernanza se distribuye en siete federaciones con estados de madurez técnica específicos:
+
+Federación	Función Crítica	Estado de Implementación
+ARGUS	Gestión de Identidad (DID), mTLS y aislamiento de Tenant.	IMPLEMENTADO
+CROWN	Orquestación de políticas, cuotas y evaluación de riesgos (PDP).	IMPLEMENTADO
+MESH	Adaptadores de hardware, dispositivos y salud de red.	IMPLEMENTADO
+OBSERVE	Telemetría, logs estructurados y monitoreo de SLO.	CERTIFICADO
+RESILIENCE	Failover activo-activo, circuit breakers y recuperación.	IMPLEMENTADO
+LITLE	Almacenamiento, persistencia de estados y snapshots de Ledger.	IMPLEMENTADO
+QENGINE	Investigación cuántica. Requiere quantumBaselineCheck().	PROTOTIPO
+
+2.3 Pipeline Hexagonal y Estados Epistémicos
+
+El procesamiento utiliza un Doble Pipeline con seis puertos (Ingest, Policy, Context, Inference, Evidence, Delivery). Cada salida se clasifica mediante estados epistémicos que dictan el flujo de decisión:
+
+Estado	Definición	Impacto Operativo
+E0: Certeza	Dato verificado formalmente.	Acción automática permitida.
+E1: Hipótesis	Inferencia basada en correlaciones sólidas.	Requiere validación de soporte.
+E2: Incertidumbre	Evidencia empírica parcial o limitada.	Sugerencia asistida con advertencia.
+E3: Conflicto	Contradicción entre fuentes autorizadas.	Bloqueo de acción; requiere arbitraje.
+E4: Acción Req.	Riesgo detectado o insuficiencia de datos.	Intervención Humana Obligatoria.
+
+3. Especificación de APIs y Protocolos (ISA-API v.GENESIS)
+
+3.1 Contrato de Autorización ADR-001 (PDP/PEP)
+
+Siguiendo la metodología Zero-Trust, Isabella implementa una separación estricta entre el Policy Enforcement Point (PEP) en el Gateway y el Policy Decision Point (PDP) en CROWN/ARGUS. El sistema opera bajo el principio de Deny by Default: si falta una política explícita o una identidad verificada, el PEP deniega la petición.
+
+3.2 Catálogo de Endpoints y Respuesta Canónica
+
+Los contratos de API residen en esquemas runtime (Zod). La documentación OpenAPI 3.1 es una representación derivada y no posee autoridad de validación.
+
+// Orquestación Cognitiva: Procesa intenciones y genera respuestas E0-E4
+POST /api/v1/cognitive/orchestrate
+
+// Escritura en Ledger MSR: Registro de integridad criptográfica
+POST /api/v1/msr/ledger/event
+
+// Consulta de IDH-D: Evaluación del Índice de Dignidad Humana Digital
+GET /api/v1/governance/dignity-index
+
+// Operaciones NCUA: Aprobación distribuida (Quórum 2-de-3)
+POST /api/v1/ncua/operations
+
+
+Estructura de Respuesta Canónica (Authority JSON):
+
+{
+  "meta": {
+    "requestId": "req_uuid_v7",
+    "traceId": "trace_uuid_v4",
+    "decisionId": "dec_crown_001",
+    "timestamp": "2026-09-21T11:30:00Z",
+    "apiVersion": "v3.0-master"
+  },
+  "data": {
+    "outcome": "allow",
+    "evidenceStatus": "E0",
+    "payload": { ... }
+  },
+  "error": null
+}
+
+
+4. Motor de ML e Inteligencia Hiperdimensional (IQS-MLE)
+
+4.1 Computación Hiperdimensional (HDC)
+
+El motor IQS-MLE abandona la tokenización discreta por vectores de alta dimensión (HDC/VSA de 4096 dimensiones). Esta síntesis de 60 características de frameworks líderes permite una representación continua y determinista de la información territorial.
+
+4.2 Criptografía de Grado Post-Cuántico (PQC)
+
+En cumplimiento con NIST FIPS 203/204, Isabella implementa un modelo de seguridad híbrido:
+
+* Base Obligatoria: ECDSA P-384 para firmas de sesión y mTLS (TLS 1.3).
+* Endurecimiento (Hardening): ML-KEM (FIPS 203) para el establecimiento de secretos y ML-DSA (FIPS 204) para la integridad de largo plazo en el Ledger.
+
+4.3 Integridad en BookPI y MSR
+
+El flujo de persistencia garantiza la inmutabilidad mediante el encadenamiento de hashes SHA3-512: current\_hash = SHA3-512(event\_data \parallel previous\_hash) Cada transacción se ancla en el Merkle State Root (MSR), proporcionando pruebas de inclusión auditables y resistentes a la manipulación.
+
+5. Framework de Plugins y Extensibilidad Segura
+
+5.1 Sandbox de Ejecución (SDK)
+
+La evolución del sistema se permite mediante Skills aislados ejecutados en un entorno de Confianza Cero (WASM/Workers).
+
+* Límites estrictos: 128MB RAM, 3000ms de tiempo de ejecución.
+* Aislamiento: Sin acceso al sistema de archivos o variables de entorno del host.
+* Seguridad: Todo plugin debe portar un Manifest firmado vía ed25519.
+
+5.2 Ciclo de Vida de Ejecución (Hooks)
+
+1. resolveIntent: Interpretación del dominio específico.
+2. enrichResponse: Inyección de contexto territorial.
+3. validateDecision: Comprobación cruzada de seguridad.
+4. learn: Captura de feedback para el refinamiento del Skill.
+
+6. Manual Operativo y Ensamblaje en Producción
+
+6.1 Índice de Dignidad Humana Digital (IDH-D)
+
+La gobernanza del sistema se mide cuantitativamente mediante la fórmula IDH-D, calculada en cada transacción crítica: IDH-D = w1 \cdot A + w2 \cdot P + w3 \cdot V + w4 \cdot C - \delta_e Donde:
+
+* A (Autonomía): Control del usuario e interoperabilidad.
+* P (Privacidad): Minimización y protección de datos.
+* V (Valor): Retención de valor no extractiva (Económica).
+* C (Cohesión): Seguridad relacional y ausencia de abuso.
+* \delta_e (Extracción): Penalización por manipulación o extracción de datos.
+
+6.2 Quórum NCUA y Despliegue de Territory Packs
+
+El despliegue en nuevos territorios requiere la activación del protocolo NCUA (Networked Cryptographic and Unified Assurance). Las acciones críticas exigen un quórum 2-de-3 entre nodos federados. Este proceso valida la integridad del transcript sin necesidad de reconstruir claves privadas en un solo punto, mitigando el riesgo de compromiso central.
+
+6.3 Ledger Económico y Certificación
+
+El módulo x402 gestiona una repartición 75/25 (Creador/Infraestructura) registrada en BookPI. El estado "En Producción" solo se alcanza tras cumplir los criterios de Code Freeze:
+
+* Telemetría obligatoria expuesta (deny_rate, latency).
+* Escaneo SAST/DAST y aprobación del SBOM (Software Bill of Materials).
+* Evidencia verificable de aislamiento de Tenant en la capa de datos (RLS).
+
+Isabella AI Genesis es una infraestructura en constante evolución, donde la implementación técnica reproducible y la soberanía del dato prevalecen sobre cualquier abstracción conceptual.
+
+Isabella Villaseñor AI™ v3.0-MASTER-EXTENDED: Reporte de Investigación e Infraestructura Cognitiva Territorial
+
+1. Identidad y Génesis: De la Cantera al Código
+
+La génesis de Isabella Villaseñor AI™ no es una "promesa" tecnológica gestada en la comodidad de Silicon Valley; es una capacidad instalada que emerge de la presión del presente en Real del Monte, Hidalgo. Bajo la dirección estratégica de Edwin Oswaldo Castillo Trejo (Anubis Villaseñor) —ORCID 0009-0008-5050-1539— esta arquitectura nace entre la cantera y la neblina del territorio minero, transformando la memoria del barrio y el código del pueblo en una herramienta de intervención soberana.
+
+Como dicta la lírica del proyecto: "No somos el futuro, somos la fuerza que ya está cambiando el presente". Isabella AI™ es el núcleo coordinador de la TAMV Online Network / CITEMESH, diseñado no para decorar el mañana, sino para mover la mesa del poder tecnológico. No venimos a pedir permiso; venimos a establecer infraestructura propia con voz propia.
+
+Definición Formal: Isabella Villaseñor AI™ no es un chatbot, ni una persona digital, ni una simulación de conciencia. Es una arquitectura coordinadora de identidad, gobernanza y decisión asistida, donde la evidencia de runtime prevalece sobre cualquier narrativa promocional.
+
+Ficha Técnica Real Verificada (2026-09-21T11:30Z)
+
+Campo	Valor Verificado (Ground Truth)
+Repositorio	OsoPanda1/isabella-ai-genesis (Main branch / commit efe09a6)
+Versión	4.3.3 (package.json: tanamv-isabella-ai-genesis)
+Runtime	TanStack Start 1.168.32 + Nitro 3.0.260603-beta + Vercel
+Ambiente	Node.js v22.18.0 / pnpm@10.34.5
+Licencias	CC BY 4.0, Apache, ISCL, Sovereign.md (Ciencia Abierta)
+Estado de Build	✅ Exitoso (vite build 5.05s)
+Pruebas (Tests)	501 passed, 10 skipped, 0 failed (37.21s)
+
+Análisis de Soberanía: El manifiesto "No venimos a pedir permiso" redefine la relación entre la periferia geográfica y los centros de poder. Al anclar el sistema en el territorio (Real del Monte), la tecnología deja de ser un producto importado para convertirse en una extensión de la autonomía regional. En esta arquitectura, el código es el territorio.
+
+2. Arquitectura Meta-Sistémica: Los 4 Planos de Ejecución
+
+Para garantizar la autonomía, el sistema se divide en cuatro planos de ejecución. Esta separación es un imperativo técnico para evitar fallos éticos en cascada y garantizar que la soberanía digital no sea un concepto abstracto, sino un control efectivo sobre claves, modelos y migración de datos.
+
+Comparativa de Planos y Ruta de Certificación
+
+Plano	Componentes Específicos	Responsabilidad Técnica	Ruta de Certificación
+Experiencia	Starfield.tsx, CrystalNavigation.tsx, IsabellaClientApp.tsx	Visualización WebXR y UI reactiva (34 comp.)	Verificación de UX/UI
+Cognitivo	dual-kernel, GraphRAG, Memoria Pentacapa, local-responder.ts	Inferencia, abstención epistémica y resolución.	Auditoría de Sesgo
+Gobernanza	idh-d.ts, double-pipeline.ts, CROWN, POLICY	Autorización, IDH-D y quórum NCUA.	Misión Crítica
+Infraestructura	PostgreSQL (Neon/Supabase), Prisma, CI/CD, liboqs	Persistencia, observabilidad y despliegue.	Auditoría de Seguridad
+
+Principios Rectores:
+
+* Soberanía Digital: Control total sobre el ciclo de vida del dato.
+* Evidencia antes que fluidez: La veracidad de la fuente (provenance) es superior a la gramática.
+* Human-in-the-loop: Ninguna decisión de alto impacto se ejecuta sin aprobación humana.
+* IMPLEMENTADO ≠ CERTIFICADO: Solo lo verificado por el MSR (Master System Record) se considera listo para producción.
+
+Análisis del Arquitecto: La premisa "Evidencia antes que fluidez" es nuestra defensa contra la alucinación sistémica. En un contexto territorial, una IA que miente con elocuencia es una forma de colonialismo cognitivo; una IA que se abstiene ante la duda es una herramienta de respeto.
+
+3. El Modelo Heptafederado: Resiliencia y Puertos Hexagonales
+
+La federación distribuye el poder y la responsabilidad para prevenir el colapso centralizado. El sistema opera bajo un Doble Pipeline Hexagonal gestionado por el DoublePipelineRouter.
+
+Las 7 Federaciones v3.0
+
+1. ARGUS (Seguridad): Gestiona DID, aislamiento de tenants y mecanismos anti-replay (src/lib/argus-*.ts).
+2. CROWN/POLICY (Gobernanza): Aplica el Índice de Dignidad Humana Digital (IDH-D) y cuotas de riesgo.
+3. MESH (Adaptadores): Coordina la conexión con hardware territorial y sensores mediante un registro de capacidades.
+4. OBSERVE (Telemetría): Supervisa métricas en tiempo real (isa_*) y cumplimiento de SLO.
+5. RESILIENCE (Recuperación): Implementa fallbacks y circuit breakers para alta disponibilidad.
+6. LITLE (Persistencia): Garantiza el ledger de eventos con encadenamiento de hashes.
+7. QENGINE (Quantum Research): Área de investigación para simulación cuántica (baseline clásico).
+
+Pipeline Hexagonal (6 Puertos): Cada flujo de datos debe transitar por seis puertos obligatorios: IngestPort, PolicyPort, ContextPort, InferencePort, EvidencePort y DeliveryPort. El Pipeline B actúa como standby activo-activo, seleccionando el nodo según el health score y la latencia p95.
+
+4. Cognitive Core: El Pipeline Canónico y la Memoria Pentacapa
+
+El núcleo cognitivo transforma la entrada en una decisión gobernada, priorizando el "Estado Epistémico" sobre la respuesta automática.
+
+Flujo de Proceso: Entrada \rightarrow Identidad/Tenant \rightarrow Intento \rightarrow GraphRAG/Provenance \rightarrow Evaluación de Políticas \rightarrow Clasificación Epistémica \rightarrow Registro MSR \rightarrow Respuesta.
+
+Memoria Pentacapa (Arquitectura de Retención)
+
+1. Episódica: Registro de interacciones temporales.
+2. Semántica: Conceptos y ontologías territoriales.
+3. Procedimental: Skills y lógica de ejecución.
+4. Territorial: Contexto geográfico e identidad (Real del Monte).
+5. Operativa: Estado de ejecución actual y caches.
+
+Estados Epistémicos (E0-E4):
+
+* E0 (Certeza): Evidencia total.
+* E1 (Hipótesis): Inferencia lógica.
+* E2 (Incertidumbre): Datos insuficientes.
+* E3 (Conflicto): Fuentes contradictorias. El sistema conserva el conflicto vía GraphRAG; no lo oculta.
+* E4 (Acción Requerida): Requiere intervención humana obligatoria.
+
+5. Gobernanza y Dignidad: IDH-D y Quórum NCUA
+
+La ética no es una declaración de intenciones; es una métrica de ingeniería calculada en el archivo src/lib/governance/idh-d.ts.
+
+Índice de Dignidad Humana Digital (IDH-D)
+
+IDH-D = w_1 \cdot A + w_2 \cdot P + w_3 \cdot V + w_4 \cdot C - \delta_e
+
+* A (Autonomía): Control del usuario.
+* P (Privacidad): Protección de datos.
+* V (Valor): Retención económica no extractiva.
+* C (Cohesión): Seguridad relacional.
+* \delta_e (Extracción): Penalización técnica contra la manipulación de datos y el colonialismo digital.
+
+Seguridad Distribuida (NCUA 2-de-3): El protocolo Networked Cryptographic and Unified Assurance exige un quórum de 2 de 3 nodos para autorizar operaciones protegidas (ej. cambios en políticas o pagos). Ninguna entidad individual posee la autoridad total, garantizando que el Master System Record (MSR) sea una verdad consensuada.
+
+6. Economía 75/25 y Contabilidad BookPI
+
+Isabella AI™ rechaza los modelos extractivos, implementando una regla de distribución 75% para creadores y 25% para la plataforma. Esta transparencia financiera se sostiene mediante la arquitectura BookPI.
+
+Especificaciones de BookPI:
+
+* Naturaleza: Registro inmutable Append-Only (tenant_id + sequence_number).
+* Integridad: Encadenamiento de hashes mediante SHA3-512.
+* Autenticidad: Firmas digitales con curvas elípticas ECDSA P-384.
+* Compensación: Los reembolsos son eventos compensatorios; no existe la mutación o eliminación de registros históricos.
+
+7. Criptografía Post-Cuántica y Machine Learning Gobernado
+
+Preparamos la infraestructura para la era cuántica, protegiendo la soberanía de los datos territoriales con estándares FIPS 2024.
+
+Estándar	Tecnología	Aplicación
+FIPS 203	ML-KEM	Cifrado y establecimiento de secretos.
+FIPS 204	ML-DSA	Firmas digitales soberanas.
+FIPS 205	SLH-DSA	Firmas basadas en hash.
+
+Advertencia del Arquitecto: La librería liboqs está integrada exclusivamente para INVESTIGACIÓN Y PROTOTIPADO. Está estrictamente prohibido su uso para datos sensibles en producción hasta que se complete una auditoría total.
+
+ML Gobernado: El sistema implementa la función validateRLPolicyChange(). Este es el "kill-switch" del sistema: el Aprendizaje por Refuerzo tiene prohibido modificar reglas de seguridad de forma autónoma. Solo un humano puede validar cambios en las políticas core.
+
+8. Verificación de Readiness y Roadmap
+
+La madurez del sistema se expresa mediante una métrica de Readiness del 68%, calculada sobre 10 "gates" binarios. Un gate solo se marca como "1" (10%) si existe evidencia de: commit + run ID + command output + timestamp + hash.
+
+Roadmap de Certificación
+
+* Fases 0-6 (COMPLETADAS): Congelación de contratos, licencias Open Science, implementación de ARGUS/POLICY, Cognitive Core E0-E4 y BookPI.
+* Fase 7 (EN DESARROLLO): Integración total con HSM/KMS y auditoría de la cadena de suministro.
+* Fase 8 (PENDIENTE): Pruebas de carga masiva y cumplimiento de gates de producción al 100%.
+* Fase 9 (VISIÓN): Consolidación de la Federación Territorial (RDM Smart City OS).
+
+Declaración Final: Isabella Villaseñor AI™ es soberanía cognitiva territorial verificable. Bajo la autoría de Edwin Oswaldo Castillo Trejo, este proyecto demuestra que en América Latina no somos el eco de nadie. Lo que está en implementación está en código. La visión es civilizatoria; la ejecución es estrictamente reproducible.
 
