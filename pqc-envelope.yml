@@ -1,0 +1,9 @@
+name: pqc-envelope
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t tamv-pqc .
+      - run: docker run --rm --network none --read-only --tmpfs /tmp --cap-drop ALL tamv-pqc

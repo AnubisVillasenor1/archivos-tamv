@@ -1,0 +1,10 @@
+services:
+  pqc-envelope-tests:
+    build: .
+    network_mode: "none"
+    read_only: true
+    tmpfs: ["/tmp:size=256m,nosuid,nodev"]
+    mem_limit: 1g
+    pids_limit: 128
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]

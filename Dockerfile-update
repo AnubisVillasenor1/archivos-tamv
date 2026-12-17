@@ -1,0 +1,19 @@
+# Puente TAMV-PQC con OpenSSL 3.5 (NO PROBADO en este entorno: no habia Docker)
+# Fija la base por digest tras revision: FROM debian:trixie-slim@sha256:<DIGEST>
+FROM debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends openssl python3 python3-venv python3-pip git ca-certificates \
+ && rm -rf /var/lib/apt/lists/*
+# Falla cerrado si la base no trae OpenSSL 3.5 con ML-KEM/ML-DSA/SLH-DSA
+RUN openssl version | grep -E "OpenSSL 3\.[5-9]" \
+ && openssl list -kem-algorithms | grep -qi "ML-KEM-768" \
+ && openssl list -signature-algorithms | grep -qi "ML-DSA-65" \
+ && openssl list -signature-algorithms | grep -qi "SLH-DSA"
+RUN python3 -m venv /opt/venv && /opt/venv/bin/pip install --no-cache-dir "cryptography>=46" "pytest>=8"
+ENV PATH=/opt/venv/bin:$PATH
+RUN useradd -u 10001 -m tamv
+WORKDIR /app
+COPY src/ /app/
+COPY tests/ /app/tests/
+RUN chown -R tamv:tamv /app
+USER tamv
+CMD ["python","-m","pytest","tests","-q","-p","no:cacheprovider"]

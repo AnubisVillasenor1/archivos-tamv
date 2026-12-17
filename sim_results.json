@@ -1,0 +1,70 @@
+{
+ "shor_N15": {
+  "periodo": 4,
+  "factores": [
+   3,
+   5
+  ],
+  "picos_mas_probables": [
+   128,
+   192,
+   0,
+   64
+  ],
+  "prob_top4": 1.0
+ },
+ "ataque_supuesto": {
+  "clasico_solo_X25519_descifrado": true,
+  "hibrido_descifrado": false,
+  "firma_falsificada_aceptada_con_Ed25519_rota": false,
+  "motivo_rechazo": "FAIL_CLOSED:ML-DSA"
+ },
+ "grover": {
+  "128": {
+   "iteraciones_log2": 64,
+   "anios_a_1e6_it_s": "5.84e+05"
+  },
+  "192": {
+   "iteraciones_log2": 96,
+   "anios_a_1e6_it_s": "2.51e+15"
+  },
+  "256": {
+   "iteraciones_log2": 128,
+   "anios_a_1e6_it_s": "1.08e+25"
+  }
+ },
+ "mosca": [
+  {
+   "activo": "Telemetria IoT efimera",
+   "vida_anios": 1,
+   "migracion_anios": 1,
+   "CRQC_8a": "ok",
+   "CRQC_12a": "ok",
+   "CRQC_20a": "ok"
+  },
+  {
+   "activo": "Gemelo digital / registros territoriales",
+   "vida_anios": 10,
+   "migracion_anios": 2,
+   "CRQC_8a": "EXPUESTO",
+   "CRQC_12a": "ok",
+   "CRQC_20a": "ok"
+  },
+  {
+   "activo": "Evidencia BookPI / recibos",
+   "vida_anios": 25,
+   "migracion_anios": 3,
+   "CRQC_8a": "EXPUESTO",
+   "CRQC_12a": "EXPUESTO",
+   "CRQC_20a": "EXPUESTO"
+  },
+  {
+   "activo": "Identidad y credenciales F1",
+   "vida_anios": 30,
+   "migracion_anios": 3,
+   "CRQC_8a": "EXPUESTO",
+   "CRQC_12a": "EXPUESTO",
+   "CRQC_20a": "EXPUESTO"
+  }
+ ]
+}
